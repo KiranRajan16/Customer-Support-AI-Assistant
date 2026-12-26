@@ -1,0 +1,301 @@
+Ticket_ID,Customer_ID,Created_Date,Channel,Product,Customer_tier,Previous_Contacts,Ticket_Text,Resolution_Status
+TKT1001,CUST118,2026-05-21,Email,Smartphone,Vip,3,My payment was deducted but the order was not confirmed.,Open
+TKT1002,CUST178,2026-04-22,Email,Tablet,Vip,5,The product I purchased stopped working after a few days. I need assistance.,Pending
+TKT1003,CUST101,2026-10-29,Web,Subscription,Premium,2,The delivery agent has not contacted me regarding my package.,In Progress
+TKT1004,CUST113,2026-02-22,Chat,Software,Vip,2,My shipment is delayed and I need an update on its status.,Open
+TKT1005,CUST171,2026-03-05,Chat,Software,Vip,1,I would like to know how to contact your support team.,Open
+TKT1006,CUST130,2026-05-29,Email,Subscription,Premium,3,The item received is defective and does not function as expected.,Resolved
+TKT1007,CUST135,2026-07-01,Email,SmartWatch,Vip,5,The returned product was received but the refund is still pending.,In Progress
+TKT1008,CUST172,2026-07-14,Web,Software,Standard,1,I would like to request a refund for my recent purchase.,Open
+TKT1009,CUST173,2026-05-18,Chat,Tablet,Vip,3,I am unable to complete an operation because of a technical error.,Pending
+TKT1010,CUST172,2026-05-16,Chat,Subscription,Vip,3,Can you explain the return and replacement policy?,Resolved
+TKT1011,CUST107,2026-09-18,Email,SmartWatch,Vip,1,The tracking information has not been updated for several days.,Pending
+TKT1012,CUST168,2026-07-15,Chat,Laptop,Vip,5,I am unable to complete my payment using my card.,Open
+TKT1013,CUST121,2026-02-27,Phone,Laptop,Vip,5,My account appears to be locked and I cannot access my profile.,Resolved
+TKT1014,CUST165,2026-02-24,Web,SmartWatch,Premium,1,My refund has been delayed beyond the expected processing period.,Open
+TKT1015,CUST147,2026-01-10,Chat,Tablet,Standard,1,I am unable to complete an operation because of a technical error.,Open
+TKT1016,CUST117,2026-02-05,Web,Other,Vip,1,I am unable to complete my payment using my card.,Resolved
+TKT1017,CUST126,2026-10-04,Chat,Subscription,Vip,5,My subscription renewal failed even though my payment method is valid.,Resolved
+TKT1018,CUST129,2026-08-20,Email,Software,Standard,4,I would like to know how to contact your support team.,In Progress
+TKT1019,CUST108,2026-02-06,Web,Smartphone,Standard,2,My order has not arrived even though the expected delivery date has passed.,Open
+TKT1020,CUST170,2026-12-09,Web,Other,Standard,3,My shipment is delayed and I need an update on its status.,Pending
+TKT1021,CUST146,2026-02-19,Phone,Subscription,Premium,5,My order has not arrived even though the expected delivery date has passed.,Open
+TKT1022,CUST114,2026-07-26,Web,Tablet,Standard,4,My payment was deducted but the order was not confirmed.,Pending
+TKT1023,CUST132,2026-04-04,Email,Other,Vip,0,I would like to request a refund for my recent purchase.,Open
+TKT1024,CUST163,2026-05-02,Phone,Tablet,Premium,0,The product I purchased stopped working after a few days. I need assistance.,In Progress
+TKT1025,CUST159,2026-07-19,Chat,Subscription,Vip,5,I was charged for a subscription that I thought I had cancelled.,Pending
+TKT1026,CUST175,2026-06-01,Email,Software,Standard,0,Please let me know when my refund will be processed.,Pending
+TKT1027,CUST124,2026-09-18,Email,Smartphone,Vip,1,I cancelled my order but have not received my refund.,Pending
+TKT1028,CUST106,2026-05-07,Email,Subscription,Vip,4,The transaction is showing as pending even though the amount was debited.,Resolved
+TKT1029,CUST131,2026-12-09,Chat,Subscription,Standard,5,I am unable to reset my password using the registered email address.,Resolved
+TKT1030,CUST180,2026-02-07,Email,Smartphone,Vip,1,I need information about the warranty coverage.,Resolved
+TKT1031,CUST137,2026-02-05,Web,Other,Vip,5,The returned product was received but the refund is still pending.,Resolved
+TKT1032,CUST118,2026-06-03,Chat,Smartphone,Standard,5,The device keeps malfunctioning despite following the instructions.,In Progress
+TKT1033,CUST144,2026-11-06,Web,Headphones,Vip,3,My account appears to be locked and I cannot access my profile.,Resolved
+TKT1034,CUST136,2026-11-21,Email,Laptop,Premium,1,The product I purchased stopped working after a few days. I need assistance.,Resolved
+TKT1035,CUST172,2026-10-10,Email,Smartphone,Standard,5,I would like to request a refund for my recent purchase.,In Progress
+TKT1036,CUST156,2026-10-26,Web,Laptop,Premium,2,"I purchased this product recently, but it has developed a serious issue.",Open
+TKT1037,CUST114,2026-12-16,Chat,Subscription,Vip,5,I am experiencing repeated errors while using the application.,In Progress
+TKT1038,CUST123,2026-04-01,Chat,Subscription,Vip,5,The tracking information has not been updated for several days.,In Progress
+TKT1039,CUST105,2026-02-25,Phone,Tablet,Standard,3,I am unable to reset my password using the registered email address.,Resolved
+TKT1040,CUST125,2026-04-25,Phone,Software,Premium,0,I am unable to reset my password using the registered email address.,Resolved
+TKT1041,CUST169,2026-07-24,Chat,Laptop,Standard,2,The application stopped responding after the latest update.,In Progress
+TKT1042,CUST145,2026-02-25,Chat,Subscription,Vip,4,I cannot log in to my account despite entering the correct password.,Open
+TKT1043,CUST156,2026-04-08,Email,Tablet,Premium,3,I would like assistance cancelling my subscription.,Open
+TKT1044,CUST116,2026-06-10,Chat,Headphones,Vip,3,The application stopped responding after the latest update.,Resolved
+TKT1045,CUST154,2026-10-11,Phone,SmartWatch,Vip,4,I want to change my current subscription plan.,Resolved
+TKT1046,CUST127,2026-01-01,Phone,Software,Premium,3,I would like assistance cancelling my subscription.,Pending
+TKT1047,CUST111,2026-08-31,Chat,Software,Standard,1,I urgently need my order but the shipment is still in transit.,Resolved
+TKT1048,CUST132,2026-03-17,Phone,Smartphone,Premium,3,The tracking information has not been updated for several days.,In Progress
+TKT1049,CUST101,2026-07-24,Email,Subscription,Standard,1,The premium features are unavailable despite my active subscription.,Pending
+TKT1050,CUST118,2026-05-08,Phone,Software,Premium,4,The device keeps malfunctioning despite following the instructions.,Pending
+TKT1051,CUST132,2026-09-01,Chat,Other,Vip,1,Can you explain the return and replacement policy?,Resolved
+TKT1052,CUST143,2026-05-27,Chat,Smartphone,Standard,1,I would like to know more about the available product features.,In Progress
+TKT1053,CUST153,2026-04-20,Chat,Other,Premium,0,My subscription renewal failed even though my payment method is valid.,In Progress
+TKT1054,CUST174,2026-10-27,Phone,Other,Standard,2,The premium features are unavailable despite my active subscription.,Resolved
+TKT1055,CUST170,2026-10-03,Web,Other,Standard,2,The premium features are unavailable despite my active subscription.,Pending
+TKT1056,CUST152,2026-07-19,Web,Other,Standard,4,I would like to know more about the available product features.,Open
+TKT1057,CUST111,2026-10-16,Phone,SmartWatch,Premium,1,I would like assistance cancelling my subscription.,Open
+TKT1058,CUST142,2026-06-17,Chat,Subscription,Premium,3,I am not receiving the verification code required to log in.,Resolved
+TKT1059,CUST107,2026-01-10,Chat,Tablet,Vip,0,I am unable to complete my payment using my card.,Open
+TKT1060,CUST120,2026-04-13,Web,SmartWatch,Premium,5,The item received is defective and does not function as expected.,Open
+TKT1061,CUST178,2026-05-12,Email,SmartWatch,Premium,0,The delivery agent has not contacted me regarding my package.,Open
+TKT1062,CUST126,2026-12-13,Email,Tablet,Standard,5,I need assistance recovering access to my account.,Resolved
+TKT1063,CUST155,2026-01-22,Chat,Smartphone,Vip,5,The transaction is showing as pending even though the amount was debited.,Resolved
+TKT1064,CUST147,2026-09-08,Phone,SmartWatch,Premium,1,The product quality is disappointing and I would like a replacement.,Resolved
+TKT1065,CUST135,2026-08-12,Chat,Tablet,Standard,2,Please help me understand the available payment options.,Pending
+TKT1066,CUST149,2026-10-19,Chat,Laptop,Premium,2,The delivery agent has not contacted me regarding my package.,In Progress
+TKT1067,CUST136,2026-07-01,Chat,Laptop,Vip,1,Can you explain the return and replacement policy?,Open
+TKT1068,CUST131,2026-09-08,Phone,Other,Premium,0,The delivery agent has not contacted me regarding my package.,Open
+TKT1069,CUST140,2026-07-27,Chat,Other,Vip,4,I am unable to reset my password using the registered email address.,Resolved
+TKT1070,CUST159,2026-06-19,Chat,Headphones,Premium,1,I would like assistance cancelling my subscription.,Open
+TKT1071,CUST124,2026-03-03,Web,Tablet,Vip,3,My shipment is delayed and I need an update on its status.,Resolved
+TKT1072,CUST147,2026-04-10,Web,Headphones,Standard,5,I cannot log in to my account despite entering the correct password.,In Progress
+TKT1073,CUST117,2026-01-28,Phone,Smartphone,Standard,4,I cannot log in to my account despite entering the correct password.,Resolved
+TKT1074,CUST107,2026-08-14,Chat,Other,Standard,0,Please help me understand the available payment options.,Pending
+TKT1075,CUST107,2026-10-23,Web,SmartWatch,Vip,2,I would like to know more about the available product features.,Open
+TKT1076,CUST177,2026-10-13,Web,Subscription,Premium,3,My order has not arrived even though the expected delivery date has passed.,Resolved
+TKT1077,CUST179,2026-10-19,Email,Tablet,Vip,1,I want to change my current subscription plan.,Resolved
+TKT1078,CUST110,2026-05-03,Web,Laptop,Premium,3,I was charged twice for the same transaction.,Pending
+TKT1079,CUST137,2026-04-29,Phone,Smartphone,Vip,1,I cannot log in to my account despite entering the correct password.,Resolved
+TKT1080,CUST120,2026-02-28,Chat,SmartWatch,Standard,0,The delivery agent has not contacted me regarding my package.,In Progress
+TKT1081,CUST116,2026-10-19,Phone,Headphones,Vip,3,I need assistance recovering access to my account.,Resolved
+TKT1082,CUST156,2026-02-11,Chat,Headphones,Standard,0,Please help me understand the available payment options.,In Progress
+TKT1083,CUST123,2026-10-23,Phone,Other,Premium,1,"I purchased this product recently, but it has developed a serious issue.",Pending
+TKT1084,CUST143,2026-08-29,Chat,Smartphone,Standard,2,I would like to know more about the available product features.,Pending
+TKT1085,CUST171,2026-12-06,Email,Other,Standard,2,I need information about the warranty coverage.,Resolved
+TKT1086,CUST101,2026-07-26,Phone,Subscription,Standard,1,The application crashes whenever I try to open it.,Resolved
+TKT1087,CUST171,2026-01-27,Web,Headphones,Premium,5,Please help me understand the available payment options.,Pending
+TKT1088,CUST131,2026-11-19,Web,Headphones,Vip,0,My payment was deducted but the order was not confirmed.,Pending
+TKT1089,CUST120,2026-02-28,Phone,Headphones,Vip,5,I was charged twice for the same transaction.,Resolved
+TKT1090,CUST171,2026-08-30,Web,Subscription,Standard,4,The premium features are unavailable despite my active subscription.,In Progress
+TKT1091,CUST165,2026-08-01,Chat,Laptop,Premium,5,The payment failed but money was deducted from my bank account.,Resolved
+TKT1092,CUST145,2026-08-17,Chat,Subscription,Premium,2,Can you explain the return and replacement policy?,In Progress
+TKT1093,CUST153,2026-07-16,Email,Software,Vip,3,I urgently need my order but the shipment is still in transit.,Pending
+TKT1094,CUST165,2026-09-11,Chat,Smartphone,Premium,0,My subscription renewal failed even though my payment method is valid.,Pending
+TKT1095,CUST110,2026-07-29,Phone,Headphones,Premium,4,The item received is defective and does not function as expected.,Pending
+TKT1096,CUST141,2026-12-12,Phone,Laptop,Vip,0,The payment failed but money was deducted from my bank account.,In Progress
+TKT1097,CUST113,2026-02-16,Phone,SmartWatch,Vip,2,I am unable to reset my password using the registered email address.,Open
+TKT1098,CUST148,2026-01-29,Phone,SmartWatch,Standard,4,"I purchased this product recently, but it has developed a serious issue.",Pending
+TKT1099,CUST149,2026-03-31,Web,Other,Vip,1,Please let me know when my refund will be processed.,In Progress
+TKT1100,CUST102,2026-08-24,Phone,Headphones,Vip,4,I need information about the warranty coverage.,In Progress
+TKT1101,CUST155,2026-06-26,Chat,Other,Premium,1,I am unable to complete my payment using my card.,Pending
+TKT1102,CUST146,2026-05-02,Chat,Headphones,Standard,5,I would like to know more about the available product features.,Pending
+TKT1103,CUST107,2026-10-17,Phone,Headphones,Standard,4,I cannot log in to my account despite entering the correct password.,Resolved
+TKT1104,CUST118,2026-11-14,Email,Laptop,Premium,3,The tracking information has not been updated for several days.,Open
+TKT1105,CUST154,2026-02-16,Web,Tablet,Standard,4,I am experiencing repeated errors while using the application.,Resolved
+TKT1106,CUST138,2026-05-12,Chat,Smartphone,Premium,0,I am unable to reset my password using the registered email address.,In Progress
+TKT1107,CUST151,2026-10-13,Email,Headphones,Vip,0,The delivery agent has not contacted me regarding my package.,Pending
+TKT1108,CUST148,2026-10-27,Email,Tablet,Premium,0,The website is loading very slowly and some features are not working.,Resolved
+TKT1109,CUST139,2026-11-22,Phone,Smartphone,Standard,0,My order has not arrived even though the expected delivery date has passed.,Open
+TKT1110,CUST169,2026-03-01,Web,Subscription,Premium,2,I am not receiving the verification code required to log in.,Pending
+TKT1111,CUST163,2026-12-02,Phone,Headphones,Standard,5,I would like to request a refund for my recent purchase.,Resolved
+TKT1112,CUST147,2026-08-16,Email,Software,Vip,5,The delivery agent has not contacted me regarding my package.,Resolved
+TKT1113,CUST159,2026-05-22,Email,Tablet,Vip,5,The product quality is disappointing and I would like a replacement.,Open
+TKT1114,CUST173,2026-05-05,Web,Smartphone,Vip,1,"I purchased this product recently, but it has developed a serious issue.",In Progress
+TKT1115,CUST136,2026-03-17,Web,SmartWatch,Vip,2,My shipment is delayed and I need an update on its status.,In Progress
+TKT1116,CUST131,2026-03-09,Chat,Laptop,Standard,2,My payment was deducted but the order was not confirmed.,Open
+TKT1117,CUST109,2026-09-27,Phone,Other,Premium,4,I would like to request a refund for my recent purchase.,Open
+TKT1118,CUST167,2026-04-24,Chat,Other,Vip,0,I would like to know how to contact your support team.,Open
+TKT1119,CUST163,2026-08-07,Phone,Smartphone,Standard,2,Please help me understand the available payment options.,In Progress
+TKT1120,CUST175,2026-05-21,Chat,Subscription,Vip,4,I was charged twice for the same transaction.,Resolved
+TKT1121,CUST115,2026-11-06,Web,Subscription,Premium,1,I would like to know how to contact your support team.,Pending
+TKT1122,CUST113,2026-07-24,Chat,Subscription,Premium,5,I am unable to complete an operation because of a technical error.,Resolved
+TKT1123,CUST111,2026-08-31,Email,Subscription,Standard,5,I am experiencing repeated errors while using the application.,Resolved
+TKT1124,CUST172,2026-01-31,Chat,Smartphone,Premium,2,My refund has been delayed beyond the expected processing period.,Pending
+TKT1125,CUST114,2026-11-04,Web,SmartWatch,Vip,3,"I purchased this product recently, but it has developed a serious issue.",In Progress
+TKT1126,CUST136,2026-10-12,Web,Subscription,Vip,4,The payment failed but money was deducted from my bank account.,Open
+TKT1127,CUST140,2026-04-03,Chat,Software,Standard,1,I cannot log in to my account despite entering the correct password.,In Progress
+TKT1128,CUST104,2026-03-14,Email,Tablet,Premium,3,I was charged for a subscription that I thought I had cancelled.,Pending
+TKT1129,CUST142,2026-07-09,Email,Laptop,Standard,1,I am experiencing repeated errors while using the application.,Open
+TKT1130,CUST163,2026-08-15,Phone,Subscription,Premium,1,The payment failed but money was deducted from my bank account.,Open
+TKT1131,CUST176,2026-02-26,Phone,Headphones,Standard,1,I am unable to complete an operation because of a technical error.,Pending
+TKT1132,CUST118,2026-04-15,Chat,Headphones,Premium,0,The product I purchased stopped working after a few days. I need assistance.,Open
+TKT1133,CUST169,2026-03-31,Web,Software,Standard,3,Please help me understand the available payment options.,Open
+TKT1134,CUST141,2026-08-24,Phone,Subscription,Vip,5,I was charged for a subscription that I thought I had cancelled.,Pending
+TKT1135,CUST122,2026-07-27,Phone,Software,Standard,3,I cannot log in to my account despite entering the correct password.,Open
+TKT1136,CUST111,2026-10-29,Phone,Headphones,Vip,2,The delivery agent has not contacted me regarding my package.,In Progress
+TKT1137,CUST115,2026-02-09,Web,Software,Premium,5,I am experiencing repeated errors while using the application.,In Progress
+TKT1138,CUST123,2026-03-16,Web,Smartphone,Standard,5,My order has not arrived even though the expected delivery date has passed.,Pending
+TKT1139,CUST173,2026-10-24,Chat,Software,Standard,3,I would like to know how to contact your support team.,Open
+TKT1140,CUST136,2026-11-20,Email,Software,Vip,0,Please help me understand the available payment options.,Resolved
+TKT1141,CUST137,2026-01-20,Email,Smartphone,Vip,4,Please help me understand the available payment options.,Pending
+TKT1142,CUST106,2026-10-11,Phone,Tablet,Premium,4,I would like to know how to contact your support team.,Pending
+TKT1143,CUST144,2026-08-19,Email,SmartWatch,Standard,1,I cancelled my order but have not received my refund.,Pending
+TKT1144,CUST147,2026-09-25,Chat,Headphones,Premium,3,I would like to know how to contact your support team.,Resolved
+TKT1145,CUST172,2026-02-03,Phone,Headphones,Premium,5,"I purchased this product recently, but it has developed a serious issue.",In Progress
+TKT1146,CUST145,2026-10-26,Chat,Subscription,Standard,4,The application crashes whenever I try to open it.,Open
+TKT1147,CUST143,2026-07-12,Web,Smartphone,Vip,5,I need assistance recovering access to my account.,Pending
+TKT1148,CUST128,2026-07-05,Chat,Other,Standard,1,The application crashes whenever I try to open it.,In Progress
+TKT1149,CUST170,2026-06-01,Email,Software,Vip,1,I cancelled my order but have not received my refund.,Pending
+TKT1150,CUST180,2026-04-03,Web,Other,Standard,3,Please let me know when my refund will be processed.,Resolved
+TKT1151,CUST158,2026-11-09,Web,Tablet,Premium,3,The delivery agent has not contacted me regarding my package.,In Progress
+TKT1152,CUST137,2026-08-14,Phone,Subscription,Standard,1,The application stopped responding after the latest update.,In Progress
+TKT1153,CUST148,2026-11-25,Email,Smartphone,Premium,0,I cannot log in to my account despite entering the correct password.,In Progress
+TKT1154,CUST156,2026-09-20,Email,Tablet,Premium,2,I am not receiving the verification code required to log in.,Open
+TKT1155,CUST131,2026-07-22,Phone,Smartphone,Premium,1,I was charged for a subscription that I thought I had cancelled.,Open
+TKT1156,CUST119,2026-11-29,Web,Laptop,Premium,3,The application crashes whenever I try to open it.,In Progress
+TKT1157,CUST111,2026-11-12,Email,Headphones,Standard,1,Please help me understand the available payment options.,Pending
+TKT1158,CUST107,2026-05-02,Web,Subscription,Vip,4,The payment failed but money was deducted from my bank account.,Pending
+TKT1159,CUST103,2026-09-13,Web,SmartWatch,Premium,3,My payment was deducted but the order was not confirmed.,Open
+TKT1160,CUST111,2026-10-20,Chat,Smartphone,Vip,4,I am experiencing repeated errors while using the application.,Open
+TKT1161,CUST148,2026-01-23,Chat,Laptop,Premium,0,The premium features are unavailable despite my active subscription.,Resolved
+TKT1162,CUST143,2026-10-25,Web,Laptop,Premium,4,My order has not arrived even though the expected delivery date has passed.,Resolved
+TKT1163,CUST118,2026-09-03,Email,Other,Standard,2,I would like to request a refund for my recent purchase.,In Progress
+TKT1164,CUST140,2026-01-22,Phone,Other,Premium,0,The item received is defective and does not function as expected.,In Progress
+TKT1165,CUST135,2026-01-25,Email,Software,Premium,3,My account appears to be locked and I cannot access my profile.,Pending
+TKT1166,CUST164,2026-04-06,Chat,Headphones,Standard,5,I want to change my current subscription plan.,Pending
+TKT1167,CUST138,2026-11-05,Chat,Smartphone,Standard,2,I am unable to complete my payment using my card.,Resolved
+TKT1168,CUST122,2026-11-05,Phone,Software,Premium,0,I am not receiving the verification code required to log in.,Resolved
+TKT1169,CUST152,2026-11-24,Chat,SmartWatch,Standard,1,I want to change my current subscription plan.,Pending
+TKT1170,CUST147,2026-02-04,Chat,Subscription,Vip,0,The item received is defective and does not function as expected.,In Progress
+TKT1171,CUST110,2026-07-10,Web,Software,Premium,2,I need information about the warranty coverage.,Resolved
+TKT1172,CUST164,2026-01-14,Phone,Smartphone,Premium,2,My order has not arrived even though the expected delivery date has passed.,Pending
+TKT1173,CUST163,2026-05-27,Web,Smartphone,Standard,0,I urgently need my order but the shipment is still in transit.,Pending
+TKT1174,CUST141,2026-02-14,Chat,Smartphone,Vip,4,I would like to request a refund for my recent purchase.,Resolved
+TKT1175,CUST147,2026-11-23,Web,Smartphone,Standard,1,I am unable to reset my password using the registered email address.,In Progress
+TKT1176,CUST148,2026-07-04,Phone,SmartWatch,Vip,0,I would like to know more about the available product features.,Open
+TKT1177,CUST153,2026-09-03,Email,SmartWatch,Premium,5,I am not receiving the verification code required to log in.,Open
+TKT1178,CUST117,2026-12-15,Web,SmartWatch,Premium,4,Please help me understand the available payment options.,Open
+TKT1179,CUST121,2026-03-20,Chat,Tablet,Premium,4,The transaction is showing as pending even though the amount was debited.,Resolved
+TKT1180,CUST136,2026-04-11,Web,Headphones,Vip,4,The payment failed but money was deducted from my bank account.,Open
+TKT1181,CUST180,2026-10-25,Chat,Laptop,Standard,0,My refund has been delayed beyond the expected processing period.,Open
+TKT1182,CUST104,2026-10-20,Phone,Headphones,Vip,2,I am unable to reset my password using the registered email address.,Pending
+TKT1183,CUST108,2026-06-02,Web,Other,Premium,3,The delivery agent has not contacted me regarding my package.,Pending
+TKT1184,CUST141,2026-11-07,Chat,Subscription,Standard,2,My shipment is delayed and I need an update on its status.,Open
+TKT1185,CUST158,2026-08-27,Web,SmartWatch,Standard,0,I am experiencing repeated errors while using the application.,Resolved
+TKT1186,CUST121,2026-08-03,Chat,Software,Standard,1,I would like assistance cancelling my subscription.,Pending
+TKT1187,CUST112,2026-06-07,Phone,Other,Standard,1,Please help me understand the available payment options.,Resolved
+TKT1188,CUST161,2026-05-25,Chat,Laptop,Standard,3,The product I purchased stopped working after a few days. I need assistance.,In Progress
+TKT1189,CUST152,2026-07-26,Email,Tablet,Premium,4,My account appears to be locked and I cannot access my profile.,Resolved
+TKT1190,CUST171,2026-09-16,Chat,Smartphone,Standard,0,I am unable to complete my payment using my card.,Pending
+TKT1191,CUST119,2026-10-13,Web,Subscription,Vip,0,The website is loading very slowly and some features are not working.,Open
+TKT1192,CUST159,2026-06-20,Web,SmartWatch,Premium,4,The item received is defective and does not function as expected.,Resolved
+TKT1193,CUST139,2026-11-12,Chat,Other,Vip,4,I would like to request a refund for my recent purchase.,Resolved
+TKT1194,CUST115,2026-07-08,Phone,Headphones,Vip,5,I would like to know more about the available product features.,Open
+TKT1195,CUST130,2026-12-02,Email,Other,Standard,4,I need information about the warranty coverage.,Pending
+TKT1196,CUST115,2026-01-17,Web,Laptop,Premium,2,Please let me know when my refund will be processed.,Pending
+TKT1197,CUST179,2026-04-15,Phone,Laptop,Vip,1,I would like to request a refund for my recent purchase.,In Progress
+TKT1198,CUST123,2026-09-27,Phone,Software,Vip,2,I am unable to complete an operation because of a technical error.,Resolved
+TKT1199,CUST139,2026-05-07,Web,Headphones,Premium,5,Can you explain the return and replacement policy?,In Progress
+TKT1200,CUST136,2026-09-03,Chat,Smartphone,Vip,5,I need information about the warranty coverage.,Pending
+TKT1201,CUST137,2026-03-16,Email,Software,Premium,5,I want to change my current subscription plan.,Resolved
+TKT1202,CUST172,2026-04-14,Chat,SmartWatch,Standard,4,Can you explain the return and replacement policy?,In Progress
+TKT1203,CUST130,2026-12-09,Email,Smartphone,Premium,2,My order has not arrived even though the expected delivery date has passed.,Pending
+TKT1204,CUST121,2026-01-03,Phone,Other,Premium,5,I was charged twice for the same transaction.,In Progress
+TKT1205,CUST112,2026-05-27,Web,Laptop,Standard,3,My account appears to be locked and I cannot access my profile.,In Progress
+TKT1206,CUST138,2026-09-11,Email,Laptop,Premium,4,The product quality is disappointing and I would like a replacement.,Open
+TKT1207,CUST168,2026-08-21,Phone,SmartWatch,Vip,3,The website is loading very slowly and some features are not working.,Resolved
+TKT1208,CUST159,2026-06-19,Chat,SmartWatch,Standard,5,My order has not arrived even though the expected delivery date has passed.,Resolved
+TKT1209,CUST179,2026-12-12,Phone,Subscription,Vip,2,I need assistance recovering access to my account.,Open
+TKT1210,CUST142,2026-04-05,Web,Laptop,Premium,3,I was charged for a subscription that I thought I had cancelled.,In Progress
+TKT1211,CUST174,2026-06-18,Email,Headphones,Vip,2,I need information about the warranty coverage.,In Progress
+TKT1212,CUST152,2026-08-27,Chat,Smartphone,Vip,2,The product I purchased stopped working after a few days. I need assistance.,Resolved
+TKT1213,CUST159,2026-03-10,Chat,Subscription,Vip,4,The tracking information has not been updated for several days.,Pending
+TKT1214,CUST111,2026-12-15,Phone,Software,Standard,4,The tracking information has not been updated for several days.,Open
+TKT1215,CUST169,2026-09-16,Web,SmartWatch,Premium,4,The device keeps malfunctioning despite following the instructions.,Pending
+TKT1216,CUST166,2026-10-26,Phone,Laptop,Premium,1,I was charged twice for the same transaction.,Pending
+TKT1217,CUST140,2026-01-30,Email,Subscription,Premium,0,I would like to know how to contact your support team.,In Progress
+TKT1218,CUST109,2026-08-05,Email,Smartphone,Premium,0,My payment was deducted but the order was not confirmed.,Resolved
+TKT1219,CUST154,2026-03-11,Chat,Subscription,Premium,3,My subscription renewal failed even though my payment method is valid.,Pending
+TKT1220,CUST145,2026-03-10,Email,SmartWatch,Vip,3,The transaction is showing as pending even though the amount was debited.,In Progress
+TKT1221,CUST170,2026-01-12,Phone,Subscription,Standard,1,My order has not arrived even though the expected delivery date has passed.,Pending
+TKT1222,CUST115,2026-05-22,Email,Subscription,Vip,0,I am experiencing repeated errors while using the application.,In Progress
+TKT1223,CUST158,2026-02-21,Email,Tablet,Vip,0,My order has not arrived even though the expected delivery date has passed.,Pending
+TKT1224,CUST108,2026-10-04,Web,Headphones,Standard,5,Can you explain the return and replacement policy?,Resolved
+TKT1225,CUST167,2026-06-04,Web,Subscription,Premium,2,I am experiencing repeated errors while using the application.,Open
+TKT1226,CUST145,2026-10-12,Phone,Software,Vip,3,I would like to request a refund for my recent purchase.,Pending
+TKT1227,CUST169,2026-07-12,Phone,Tablet,Standard,2,The returned product was received but the refund is still pending.,In Progress
+TKT1228,CUST172,2026-10-15,Web,Subscription,Standard,2,I would like to know more about the available product features.,In Progress
+TKT1229,CUST169,2026-08-19,Web,Laptop,Premium,3,The application crashes whenever I try to open it.,Open
+TKT1230,CUST172,2026-10-28,Web,Other,Standard,2,I was charged twice for the same transaction.,Resolved
+TKT1231,CUST162,2026-04-08,Web,Tablet,Premium,1,The item received is defective and does not function as expected.,Resolved
+TKT1232,CUST146,2026-08-27,Chat,Headphones,Premium,4,I am not receiving the verification code required to log in.,Pending
+TKT1233,CUST127,2026-08-29,Chat,Software,Premium,0,I would like to know more about the available product features.,In Progress
+TKT1234,CUST175,2026-05-14,Phone,Headphones,Standard,1,I cancelled my order but have not received my refund.,Resolved
+TKT1235,CUST171,2026-10-19,Chat,Headphones,Premium,5,The delivery agent has not contacted me regarding my package.,Pending
+TKT1236,CUST170,2026-06-30,Phone,SmartWatch,Vip,5,Can you explain the return and replacement policy?,Open
+TKT1237,CUST101,2026-12-09,Phone,SmartWatch,Vip,1,The product I purchased stopped working after a few days. I need assistance.,Open
+TKT1238,CUST148,2026-04-22,Email,Other,Vip,3,I cancelled my order but have not received my refund.,Open
+TKT1239,CUST103,2026-10-10,Chat,Headphones,Standard,4,The device keeps malfunctioning despite following the instructions.,Pending
+TKT1240,CUST131,2026-02-19,Web,Headphones,Premium,2,I cancelled my order but have not received my refund.,Pending
+TKT1241,CUST132,2026-07-27,Web,Headphones,Vip,0,The payment failed but money was deducted from my bank account.,Open
+TKT1242,CUST161,2026-07-14,Email,Laptop,Vip,1,I am unable to complete my payment using my card.,Open
+TKT1243,CUST113,2026-11-27,Email,Tablet,Standard,5,Please help me understand the available payment options.,Pending
+TKT1244,CUST136,2026-02-08,Email,SmartWatch,Premium,0,I cannot log in to my account despite entering the correct password.,In Progress
+TKT1245,CUST173,2026-02-09,Web,Subscription,Vip,4,I would like to request a refund for my recent purchase.,Resolved
+TKT1246,CUST145,2026-02-10,Email,Smartphone,Premium,1,My subscription renewal failed even though my payment method is valid.,Open
+TKT1247,CUST142,2026-11-11,Email,Headphones,Premium,3,The application stopped responding after the latest update.,In Progress
+TKT1248,CUST175,2026-07-12,Phone,Smartphone,Vip,2,The application stopped responding after the latest update.,In Progress
+TKT1249,CUST120,2026-05-18,Phone,Software,Premium,0,My payment was deducted but the order was not confirmed.,Open
+TKT1250,CUST135,2026-08-16,Email,SmartWatch,Standard,1,"I purchased this product recently, but it has developed a serious issue.",Pending
+TKT1251,CUST114,2026-10-12,Email,Smartphone,Premium,4,I would like to know how to contact your support team.,Open
+TKT1252,CUST150,2026-01-07,Email,Tablet,Vip,4,I am unable to complete an operation because of a technical error.,In Progress
+TKT1253,CUST135,2026-03-13,Phone,SmartWatch,Standard,1,My subscription renewal failed even though my payment method is valid.,Pending
+TKT1254,CUST110,2026-06-03,Chat,Headphones,Standard,5,I am not receiving the verification code required to log in.,Pending
+TKT1255,CUST101,2026-02-24,Phone,Software,Vip,3,The delivery agent has not contacted me regarding my package.,Resolved
+TKT1256,CUST118,2026-08-09,Chat,Software,Vip,5,I need information about the warranty coverage.,In Progress
+TKT1257,CUST138,2026-04-01,Phone,Tablet,Premium,3,I need information about the warranty coverage.,Resolved
+TKT1258,CUST176,2026-02-28,Web,Laptop,Vip,3,I want to change my current subscription plan.,In Progress
+TKT1259,CUST164,2026-02-05,Web,Headphones,Standard,2,I need information about the warranty coverage.,In Progress
+TKT1260,CUST162,2026-02-07,Phone,Subscription,Vip,0,The premium features are unavailable despite my active subscription.,Resolved
+TKT1261,CUST146,2026-05-08,Web,Laptop,Vip,5,My payment was deducted but the order was not confirmed.,Pending
+TKT1262,CUST134,2026-02-24,Web,Tablet,Premium,2,I am unable to complete an operation because of a technical error.,Pending
+TKT1263,CUST104,2026-09-14,Phone,Smartphone,Premium,3,I would like to know how to contact your support team.,Open
+TKT1264,CUST159,2026-06-28,Web,Other,Premium,3,I was charged twice for the same transaction.,Open
+TKT1265,CUST106,2026-06-13,Email,Laptop,Premium,5,Please help me understand the available payment options.,Open
+TKT1266,CUST121,2026-09-22,Chat,Subscription,Premium,1,Please let me know when my refund will be processed.,Pending
+TKT1267,CUST151,2026-11-24,Email,Tablet,Premium,4,Please let me know when my refund will be processed.,Pending
+TKT1268,CUST109,2026-04-20,Email,SmartWatch,Premium,2,I was charged for a subscription that I thought I had cancelled.,In Progress
+TKT1269,CUST163,2026-05-15,Chat,Subscription,Vip,3,I would like to know more about the available product features.,Open
+TKT1270,CUST139,2026-08-23,Email,SmartWatch,Premium,0,The website is loading very slowly and some features are not working.,In Progress
+TKT1271,CUST119,2026-04-04,Phone,Subscription,Vip,1,I cannot log in to my account despite entering the correct password.,Pending
+TKT1272,CUST123,2026-09-07,Web,Other,Premium,1,My subscription renewal failed even though my payment method is valid.,In Progress
+TKT1273,CUST146,2026-11-14,Email,Other,Standard,1,I am unable to complete an operation because of a technical error.,Pending
+TKT1274,CUST157,2026-12-17,Phone,SmartWatch,Standard,4,Please help me understand the available payment options.,Open
+TKT1275,CUST169,2026-01-17,Chat,SmartWatch,Premium,4,My shipment is delayed and I need an update on its status.,Pending
+TKT1276,CUST170,2026-02-28,Chat,Laptop,Vip,3,The transaction is showing as pending even though the amount was debited.,In Progress
+TKT1277,CUST105,2026-12-01,Phone,Headphones,Premium,0,I was charged for a subscription that I thought I had cancelled.,Pending
+TKT1278,CUST145,2026-04-18,Phone,SmartWatch,Vip,1,I was charged twice for the same transaction.,In Progress
+TKT1279,CUST136,2026-10-19,Web,Software,Vip,2,My order has not arrived even though the expected delivery date has passed.,Resolved
+TKT1280,CUST153,2026-12-14,Email,Headphones,Vip,1,I need assistance recovering access to my account.,In Progress
+TKT1281,CUST151,2026-06-14,Phone,SmartWatch,Vip,5,The tracking information has not been updated for several days.,Resolved
+TKT1282,CUST112,2026-08-20,Phone,Headphones,Vip,2,The premium features are unavailable despite my active subscription.,Pending
+TKT1283,CUST112,2026-10-25,Phone,Software,Standard,4,I need information about the warranty coverage.,Pending
+TKT1284,CUST142,2026-04-19,Chat,Software,Vip,4,The delivery agent has not contacted me regarding my package.,In Progress
+TKT1285,CUST113,2026-12-16,Phone,Laptop,Standard,1,I need information about the warranty coverage.,Pending
+TKT1286,CUST117,2026-08-08,Chat,SmartWatch,Premium,0,I would like to know more about the available product features.,Resolved
+TKT1287,CUST122,2026-07-10,Email,Subscription,Vip,2,I cannot log in to my account despite entering the correct password.,In Progress
+TKT1288,CUST162,2026-02-18,Email,SmartWatch,Vip,1,I was charged for a subscription that I thought I had cancelled.,Pending
+TKT1289,CUST155,2026-06-25,Web,Other,Standard,1,The product I purchased stopped working after a few days. I need assistance.,Pending
+TKT1290,CUST139,2026-02-22,Web,Subscription,Standard,5,My payment was deducted but the order was not confirmed.,In Progress
+TKT1291,CUST122,2026-10-16,Phone,Software,Vip,1,The transaction is showing as pending even though the amount was debited.,In Progress
+TKT1292,CUST113,2026-08-15,Web,Smartphone,Vip,5,I would like assistance cancelling my subscription.,Pending
+TKT1293,CUST136,2026-06-11,Email,Tablet,Vip,4,I am unable to complete an operation because of a technical error.,Resolved
+TKT1294,CUST166,2026-04-16,Web,Subscription,Premium,5,"I purchased this product recently, but it has developed a serious issue.",Open
+TKT1295,CUST164,2026-07-17,Email,Laptop,Premium,2,The delivery agent has not contacted me regarding my package.,In Progress
+TKT1296,CUST123,2026-08-04,Phone,Smartphone,Standard,4,I would like assistance cancelling my subscription.,Open
+TKT1297,CUST108,2026-04-21,Phone,Headphones,Vip,5,"I purchased this product recently, but it has developed a serious issue.",Pending
+TKT1298,CUST169,2026-02-12,Web,Headphones,Standard,2,The premium features are unavailable despite my active subscription.,Open
+TKT1299,CUST176,2026-10-02,Email,Headphones,Vip,3,The tracking information has not been updated for several days.,In Progress
+TKT1300,CUST159,2026-02-14,Email,Headphones,Vip,5,The item received is defective and does not function as expected.,In Progress

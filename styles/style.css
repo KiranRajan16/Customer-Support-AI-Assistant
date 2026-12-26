@@ -1,0 +1,236 @@
+/* Main application background */
+.stApp {
+    background-color: #F4F7FB;
+    color: #1E293B;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1450px;
+}
+
+/* Main headings */
+h1 {
+    color: #172554 !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.8px;
+}
+
+h2, h3 {
+    color: #1E3A5F !important;
+    font-weight: 650 !important;
+}
+
+/* Paragraph and general text */
+p, label, .stMarkdown {
+    color: #334155;
+}
+
+/*SIDEBAR*/
+
+[data-testid="stSidebar"] {
+    background-color: #d2dbef;
+    border-right: 1px solid #0b1e46;
+}
+
+[data-testid="stSidebar"] h1 {
+    color: #4b0606 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stMetricValue"] {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: #123f7d;
+}
+
+/* Sidebar uploader */
+[data-testid="stSidebar"] [data-testid="stFileUploader"] {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/*KPI METRIC CARDS*/
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    padding: 18px 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748B !important;
+    font-size: 14px !important;
+    font-weight: 600;
+}
+
+[data-testid="stMetricValue"] {
+    color: #172554 !important;
+    font-size: 28px !important;
+    font-weight: 750 !important;
+}
+
+/*TABS*/
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: transparent;
+    border-radius: 8px 8px 0 0;
+    padding: 12px 18px;
+    color: #64748B;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #2563EB !important;
+    border-bottom: 3px solid #2563EB;
+}
+
+/*BUTTONS*/
+
+.stButton > button {
+    background-color: #2563EB;
+    color: #FFFFFF !important;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 650;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #1D4ED8;
+    border: none;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.stButton > button:focus {
+    outline: 2px solid #93C5FD;
+    outline-offset: 2px;
+}
+
+/* Download button */
+.stDownloadButton > button {
+    background-color: #0F766E;
+    color: white !important;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+}
+
+.stDownloadButton > button:hover {
+    background-color: #115E59;
+}
+
+/*INPUTS AND SELECT BOXES*/
+
+.stTextInput input,
+.stSelectbox [data-baseweb="select"],
+.stTextArea textarea,
+.stNumberInput input {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+}
+
+[data-baseweb="select"] {
+    border-radius: 8px;
+}
+
+/*FILE UPLOADER*/
+
+[data-testid="stFileUploader"] {
+    background-color: #FFFFFF;
+    border: 1px dashed #94A3B8;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+[data-testid="stFileUploader"]:hover {
+    border-color: #2563EB;
+}
+
+/*DATAFRAMES AND TABLES*/
+
+[data-testid="stDataFrame"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/*INFORMATION AND STATUS MESSAGES*/
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+    border: none;
+}
+
+.stSuccess {
+    border-left: 4px solid #16A34A;
+}
+
+.stError {
+    border-left: 4px solid #DC2626;
+}
+
+.stInfo {
+    border-left: 4px solid #2563EB;
+}
+
+/*DIVIDERS*/
+
+hr {
+    border-color: #E2E8F0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/*EXPANDERS*/
+
+[data-testid="stExpander"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+}
+
+/*CHART CONTAINERS*/
+
+[data-testid="stPlotlyChart"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+/*RESPONSIVE DESIGN*/
+
+@media screen and (max-width: 768px) {
+
+    .block-container {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 26px !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 22px !important;
+    }
+
+    .stTabs [data-baseweb="tab"] {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
